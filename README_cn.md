@@ -58,7 +58,7 @@ macmini-tmux          # 远端会话直接开在 ~/Developer/assistant-agent
 ## 安装
 
 ```bash
-git clone https://github.com/xhqing/macmini-tmux.git
+git clone https://github.com/carboncmdr/macmini-tmux.git
 cd macmini-tmux
 ./install.sh
 ```
@@ -116,10 +116,10 @@ MACMINI_HOST=mac-mini-lan macmini tmux
 
 ## 相关
 
-本仓库是 [assistant-agent](https://github.com/xhqing/assistant-agent)（Kit）的子项目。仓库根目录的 `AGENTS.md` 与 `.pi` 是本仓库自己的文件（本项目规则与工具）——Agent 项目与子项目自 2026-11-08 起完全独立。
+本仓库是 [assistant-agent](https://github.com/carboncmdr/assistant-agent)（Kit）的子项目。仓库根目录的 `AGENTS.md` 与 `.pi` 是本仓库自己的文件（本项目规则与工具）——Agent 项目与子项目自 2026-11-08 起完全独立。
 
 ## 许可证与署名
 
-Copyright (c) 2026 xhqing and contributors。基于 [MIT License](LICENSE.md) 发布。
+Copyright (c) 2026 carboncmdr and contributors。基于 [MIT License](LICENSE.md) 发布。
 
-署名：使用或引用本项目时，请保留版权声明并注明来源：[macmini-tmux](https://github.com/xhqing/macmini-tmux)。
+署名：使用或引用本项目时，请保留版权声明并注明来源：[macmini-tmux](https://github.com/carboncmdr/macmini-tmux)。

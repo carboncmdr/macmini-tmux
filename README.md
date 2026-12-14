@@ -58,7 +58,7 @@ macmini-tmux          # the remote session opens in ~/Developer/assistant-agent
 ## Install
 
 ```bash
-git clone https://github.com/xhqing/macmini-tmux.git
+git clone https://github.com/carboncmdr/macmini-tmux.git
 cd macmini-tmux
 ./install.sh
 ```
@@ -116,10 +116,10 @@ MACMINI_HOST=mac-mini-lan macmini tmux
 
 ## Related
 
-This repository is a subproject of [assistant-agent](https://github.com/xhqing/assistant-agent) (Kit). The `AGENTS.md` and `.pi` at the repo root are this repo's own files (project rules and tools) — the agent project and its subprojects have been fully independent since 2026-11-08.
+This repository is a subproject of [assistant-agent](https://github.com/carboncmdr/assistant-agent) (Kit). The `AGENTS.md` and `.pi` at the repo root are this repo's own files (project rules and tools) — the agent project and its subprojects have been fully independent since 2026-11-08.
 
 ## License & Attribution
 
-Copyright (c) 2026 xhqing and contributors. Released under the [MIT License](LICENSE.md).
+Copyright (c) 2026 carboncmdr and contributors. Released under the [MIT License](LICENSE.md).
 
-Attribution: if you use or reference this project, please keep the copyright notice and credit the source: [macmini-tmux](https://github.com/xhqing/macmini-tmux).
+Attribution: if you use or reference this project, please keep the copyright notice and credit the source: [macmini-tmux](https://github.com/carboncmdr/macmini-tmux).

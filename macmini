@@ -125,7 +125,7 @@ update_self() {
   if [ ! -d "$REPO/.git" ]; then
     echo "找不到本地仓库：$REPO" >&2
     echo "用 MACMINI_REPO=<仓库路径> 指定位置，或先手动 clone：" >&2
-    echo "    git clone git@github.com:xhqing/macmini-tmux.git ~/Developer/macmini-tmux" >&2
+    echo "    git clone git@github.com:carboncmdr/macmini-tmux.git ~/Developer/macmini-tmux" >&2
     exit 1
   fi
 
